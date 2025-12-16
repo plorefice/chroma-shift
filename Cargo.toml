@@ -1,0 +1,12 @@
+[package]
+name = "chroma-shift"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bevy = { version = "0.17.3", features = [
+    "experimental_bevy_ui_widgets",
+    "dynamic_linking",
+    "mp3",
+] }
+rand = "0.9.2"
